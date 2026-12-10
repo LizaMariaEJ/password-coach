@@ -27,7 +27,7 @@ A command-line tool that rates a password the way an attacker would try to guess
 
 ## How strength is estimated
 
-## How strength is estimated
+
 
 Password strength is estimated in bits of entropy. The checker compares a simple character-set estimate with a pattern-based estimate that considers common words, breached passwords, sequences, repetitions, keyboard patterns and predictable substitutions.
 
